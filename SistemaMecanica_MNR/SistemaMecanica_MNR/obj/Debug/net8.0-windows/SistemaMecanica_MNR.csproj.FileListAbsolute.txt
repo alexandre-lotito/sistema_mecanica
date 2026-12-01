@@ -1,0 +1,17 @@
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\bin\Debug\net8.0-windows\SistemaMecanica_MNR.exe
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\bin\Debug\net8.0-windows\SistemaMecanica_MNR.deps.json
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\bin\Debug\net8.0-windows\SistemaMecanica_MNR.runtimeconfig.json
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\bin\Debug\net8.0-windows\SistemaMecanica_MNR.dll
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\bin\Debug\net8.0-windows\SistemaMecanica_MNR.pdb
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.Form1.resources
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.csproj.GenerateResource.cache
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.AssemblyInfoInputs.cache
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.AssemblyInfo.cs
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.csproj.CoreCompileInputs.cache
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.dll
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\refint\SistemaMecanica_MNR.dll
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.pdb
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.genruntimeconfig.cache
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\ref\SistemaMecanica_MNR.dll
+C:\Users\Lab\source\repos\SistemaMecanica_MNR\SistemaMecanica_MNR\obj\Debug\net8.0-windows\SistemaMecanica_MNR.telaInicial.resources
