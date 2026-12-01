@@ -1,0 +1,17 @@
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\bin\Debug\net9.0-windows\TelaLogin.exe
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\bin\Debug\net9.0-windows\TelaLogin.deps.json
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\bin\Debug\net9.0-windows\TelaLogin.runtimeconfig.json
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\bin\Debug\net9.0-windows\TelaLogin.dll
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\bin\Debug\net9.0-windows\TelaLogin.pdb
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.Form1.resources
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.csproj.GenerateResource.cache
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.AssemblyInfoInputs.cache
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.AssemblyInfo.cs
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.csproj.CoreCompileInputs.cache
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.dll
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\refint\TelaLogin.dll
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.pdb
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.genruntimeconfig.cache
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\ref\TelaLogin.dll
+C:\Users\Lab\source\repos\TelaLogin\TelaLogin\obj\Debug\net9.0-windows\TelaLogin.BemVindo.resources
